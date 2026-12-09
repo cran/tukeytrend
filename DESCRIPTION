@@ -1,8 +1,8 @@
 Package: tukeytrend
 Type: Package
-Version: 0.7
+Version: 0.8
 Title: Tukeys Trend Test via Multiple Marginal Models
-Date: 2020-03-13
+Date: 2026-12-09
 Authors@R: c(person("Frank","Schaarschmidt", role=c("aut","cre"), email="schaarschmidt@biostat.uni-hannover.de"),
  person("Christian", "Ritz", role="aut"),
  person("Ludwig", "Hothorn", role="ctb"))
@@ -18,6 +18,6 @@ VignetteBuilder: knitr
 Description: Provides wrapper functions to the multiple marginal model function mmm() of package 'multcomp' to implement the trend test of Tukey, Ciminera and Heyse (1985) <DOI:10.2307/2530666> for general parametric models.
 License: GPL-2
 NeedsCompilation: no
-Packaged: 2020-03-13 13:42:32 UTC; Schaarschmidt
+Packaged: 2026-12-09 08:54:39 UTC; root
 Repository: CRAN
-Date/Publication: 2020-03-13 15:30:02 UTC
+Date/Publication: 2026-12-09 11:20:02 UTC

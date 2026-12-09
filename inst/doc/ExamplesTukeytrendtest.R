@@ -2,8 +2,8 @@
 library("xtable")
 
 ## ----echo=TRUE, eval=FALSE,  warning=FALSE, message=FALSE---------------------
-#  library("devtools")
-#  install_github("lahothorn/SiTuR")
+# library("devtools")
+# install_github("lahothorn/SiTuR")
 
 ## ----Call, echo=FALSE, warning=FALSE, message=FALSE---------------------------
 library("tukeytrend")
@@ -65,7 +65,7 @@ structure(list(Dose = c(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 62.5, 62.5,
 12.02, 9.42, 12.55, 11.11, 13.67, 10.94, 11.66, 11.03, 11.85, 
 10.24, 10.7, 10.59, 9.89, 10.57, 10.84, 9.54, 11.35, 10.58, 11.09, 
 9.93, 9.2, 9.52, 9.58, 9.62, 9.89, 8.18, 9.41, 9.05, 8.56, 8.96, 
-7.92, 9.25, 9.38, 9.23, 9.02, 9.07, 9.1, 7.9, 9.48, 8.46)), .Names = c("Dose", 
+7.92, 9.25, 9.38, 9.23, 9.02, 9.07, 9.1, 7.9, 9.48, 8.46)), names = c("Dose", 
 "BodyWt", "LiverWt"), row.names = c(NA, 60L), class = "data.frame")
 
 ## ----Exam4, echo=TRUE,results='hide', warning=FALSE, message=FALSE------------
@@ -178,7 +178,7 @@ structure(list(Dose = c(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 62.5, 62.5,
     5.1, 5.4, 5.2, 4.9, 4.6, 4.9, 4.1, 5.2, 4.9, 5.3, 4.8, 5.6, 
     5.2, 5.1, 4.9, 4.8, 5, 5.1, 4.5, 5, 5.2, 4.8, 4.4, 5.5, 4.9, 
     4.4, 4.4, 5.2, 5, 4.7, 5.2, 5, 5.4, 5.5, 4.9, 4, 5.2, 5.2, 
-    5.4, 5, 5.3, 5.5, 4.7, 5.4)), .Names = c("Dose", "BUN", "Creat", 
+    5.4, 5, 5.3, 5.5, 4.7, 5.4)), names = c("Dose", "BUN", "Creat", 
 "TP ", "ALB ", "SerumGlucose", "CreatKinase", "ALT", "SDH", "ALP", 
 "Nuc", "TBA", "Cholesterol", "Triglyceride", "Chloride", "Sodium", 
 "Calc", "PHOS", "Potassium"), row.names = c(NA, 60L), class = "data.frame")
@@ -1307,7 +1307,7 @@ structure(list(group = c(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
     0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
     1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
     0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-    0, 0, 0, 0, 0, 0, 0, 0, 0)), .Names = c("group", "ID", "death", 
+    0, 0, 0, 0, 0, 0, 0, 0, 0)), names = c("group", "ID", "death", 
 "t01", "t02", "t03", "t04", "t05", "t06", "t07", "t08", "t09", 
 "t10", "t11", "t12", "t13", "t14", "t15", "t16", "t17", "t18", 
 "t19", "t20", "t21", "t22", "t23", "t24", "t25", "t26", "t27", 
@@ -1745,7 +1745,7 @@ structure(list(Litter = c(60L, 60L, 60L, 60L, 60L, 60L, 60L,
 1L, 1L, 1L, 0L, 0L, 0L, 0L, 0L, 0L, 0L, 0L, 0L, 0L, 1L, 1L, 1L, 
 1L, 0L, 0L, 1L, 0L, 0L, 0L, 0L, 0L, 1L, 1L, 0L, 0L, 1L, 1L, 0L, 
 0L, 0L, 0L, 0L, 0L, 0L, 0L, 1L, 0L, 0L, 1L, 0L, 0L, 0L, 1L, 1L, 
-0L, 0L, 0L, 0L, 0L, 0L, 0L, 0L, 0L, 0L, 0L)), .Names = c("Litter", 
+0L, 0L, 0L, 0L, 0L, 0L, 0L, 0L, 0L, 0L, 0L)), names = c("Litter", 
 "Dose", "Weight", "Malformation"), class = "data.frame", row.names = c(NA, 
 -1028L))
 
@@ -1818,11 +1818,11 @@ Exa18
 ## ----Exa20data, echo=FALSE,results='hide', warning=FALSE, message=FALSE-------
 mn <- structure(list(group = structure(c(1L, 1L, 1L, 1L, 1L, 2L, 2L, 
 2L, 2L, 2L, 3L, 3L, 3L, 3L, 3L, 4L, 4L, 4L, 4L, 4L, 5L, 5L, 5L, 
-5L, 5L), .Label = c("Control", "D188", "D375", "D750", "Positive"
+5L, 5L), levels = c("Control", "D188", "D375", "D750", "Positive"
 ), class = "factor"), animal = c(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 
 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 22, 23, 24), 
     MN = c(4, 2, 4, 2, 2, 3, 5, 7, 2, 0, 5, 6, 1, 4, 2, 2, 4, 
-    1, 1, 0, 26, 28, 22, 37, 29)), .Names = c("group", "animal", 
+    1, 1, 0, 26, 28, 22, 37, 29)), names = c("group", "animal", 
 "MN"), row.names = c(NA, 25L), class = "data.frame")
 
 ## ----Exa20, echo=TRUE,results='asis', warning=FALSE, message=FALSE------------
@@ -1840,11 +1840,11 @@ hyalin <-
 structure(list(dose = structure(c(1L, 1L, 1L, 1L, 1L, 1L, 2L, 
 2L, 2L, 2L, 2L, 2L, 3L, 3L, 3L, 3L, 3L, 3L, 4L, 4L, 4L, 4L, 4L, 
 4L, 5L, 5L, 5L, 5L, 5L, 5L, 6L, 6L, 6L, 6L, 6L, 6L, 7L, 7L, 7L, 
-7L, 7L, 7L, 8L, 8L, 8L, 8L, 8L, 8L), .Label = c("0", "5", "10", 
+7L, 7L, 7L, 8L, 8L, 8L, 8L, 8L, 8L), levels = c("0", "5", "10", 
 "15", "20", "30", "45", "90"), class = "factor"), droplets = c(1, 
 1, 1, 1, 2, 2, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 
 3, 4, 3, 3, 3, 3, 4, 4, 3, 3, 3, 3, 4, 4, 3, 3, 3, 4, 4, 4, 3, 
-3, 3, 4, 4, 4)), .Names = c("dose", "droplets"), class = "data.frame", row.names = c(NA, 
+3, 3, 4, 4, 4)), names = c("dose", "droplets"), class = "data.frame", row.names = c(NA, 
 48L))
 
 ## ----Ordered, echo=TRUE, results='asis', warning=FALSE, message=FALSE---------
@@ -1974,7 +1974,7 @@ structure(list(dose = c(1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L,
 6.8, 6.61, 5.34, 6.11, 5.87, 6.66, 6.25, 6.4, 6.67, 6.06, 6.71, 
 6.83, 5.98, 5.61, 6.12, 6.96, 6.68, 7.43, 8.67, 8.01, 7.71, 7.94, 
 7.38, 8.28, 8.68, 8.15, 6.82, 6.65, 8.33, 7.6, 9.08, 9.74, 7.66, 
-8.51, 8.41, 9.36, 9.86, 8.75)), .Names = c("dose", "centre", 
+8.51, 8.41, 9.36, 9.86, 8.75)), names = c("dose", "centre", 
 "weight"), class = "data.frame", row.names = c(NA, -316L))
 atla$Dose[atla$dose==4] <-100
 atla$Dose[atla$dose==3] <-30
@@ -2156,7 +2156,7 @@ structure(list(Sample = structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L,
 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 2L, 2L, 2L, 2L, 2L, 
 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 
 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 
-2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L), .Label = c("1", 
+2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L, 2L), levels = c("1", 
 "2"), class = "factor"), Treatment = structure(c(1L, 1L, 1L, 
 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 
 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 
@@ -2314,7 +2314,7 @@ structure(list(Sample = structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L,
 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 
 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 
 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 5L, 
-5L), .Label = c("VC", "Low", "medium", "High", "Superhigh"), class = "factor"), 
+5L), levels = c("VC", "Low", "medium", "High", "Superhigh"), class = "factor"), 
     Tail.intensity = c(0.297642070675257, 0.230695029306598, 
     0.68111972385501, 0.118253758653864, 0.639277332464636, 0.950483365472184, 
     0.824093296468855, 0.177447908441866, 0.10513737893206, 0, 
@@ -3185,7 +3185,7 @@ structure(list(Sample = structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L,
     63L, 64L, 65L, 66L, 67L, 68L, 69L, 70L, 71L, 72L, 73L, 74L, 
     75L, 76L, 77L, 78L, 79L, 80L, 81L, 82L, 83L, 84L, 85L, 86L, 
     87L, 88L, 89L, 90L, 91L, 92L, 93L, 94L, 95L, 96L, 97L, 98L, 
-    99L, 100L), .Label = c("1", "2", "3", "4", "5", "6", "7", 
+    99L, 100L), levels = c("1", "2", "3", "4", "5", "6", "7", 
     "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", 
     "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", 
     "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", 
@@ -3389,9 +3389,9 @@ structure(list(Sample = structure(c(1L, 1L, 1L, 1L, 1L, 1L, 1L,
     25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 
     25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 
     25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 25L, 
-    25L, 25L, 25L), .Label = c("1", "2", "3", "4", "5", "6", 
+    25L, 25L, 25L), levels = c("1", "2", "3", "4", "5", "6", 
     "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", 
-    "17", "18", "19", "20", "21", "22", "23", "24", "25"), class = "factor")), .Names = c("Sample", 
+    "17", "18", "19", "20", "21", "22", "23", "24", "25"), class = "factor")), names = c("Sample", 
 "Treatment", "Tail.intensity", "Cell", "Animal_no"), class = "data.frame", row.names = c(1L, 
 2L, 3L, 4L, 5L, 6L, 7L, 8L, 9L, 10L, 11L, 12L, 13L, 14L, 15L, 
 16L, 17L, 18L, 19L, 20L, 21L, 22L, 23L, 24L, 25L, 26L, 27L, 28L, 
@@ -3696,7 +3696,7 @@ structure(list(subject = c(1L, 1L, 1L, 2L, 2L, 2L, 3L, 3L, 3L,
 1066.703, 1137.53, 1745.437, 1136.524, 1630.337, 1035.507, 1568.084, 
 1786.647, 1327.06, 1219.183, 1276.848, 2068.996, 2616.345, 2161.583, 
 1363.187, 1379.031, 1676.081, 1398.99, 794.473, 526.105, 1157.478, 
-1240.915, 1207.228)), .Names = c("subject", "period", "trt", 
+1240.915, 1207.228)), names = c("subject", "period", "trt", 
 "Ad_Lib_Lunch"), class = "data.frame", row.names = c(NA, -54L
 ))
 
